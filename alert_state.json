@@ -1,0 +1,22 @@
+{
+  "gauge-1:camera": {
+    "gauge_id": "gauge-1",
+    "kind": "camera",
+    "started": "2026-11-30T18:23:44.611+00:00",
+    "started_ts": 1796063024.611,
+    "peak": null,
+    "unit": "PSI",
+    "ticket": "GAUGE-317",
+    "last_attempt": 1796063400.241
+  },
+  "gauge-2:camera": {
+    "gauge_id": "gauge-2",
+    "kind": "camera",
+    "started": "2026-11-30T18:23:44.611+00:00",
+    "started_ts": 1796063024.611,
+    "peak": null,
+    "unit": "PSI",
+    "ticket": "GAUGE-318",
+    "last_attempt": 1796063400.241
+  }
+}
